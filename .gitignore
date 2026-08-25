@@ -1,0 +1,6 @@
+.work/
+research/
+node_modules/
+dist/
+*.tmp
+*.log

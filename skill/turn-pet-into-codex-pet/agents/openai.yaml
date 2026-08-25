@@ -1,0 +1,4 @@
+interface:
+  display_name: "把宠物做成 Codex 桌面宠物"
+  short_description: "用照片和视频制作真实宠物的 Codex Pet v2"
+  default_prompt: "请使用 $turn-pet-into-codex-pet 把我提供的宠物照片和视频做成可安装、可验证的 Codex 桌面宠物。"
