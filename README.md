@@ -24,6 +24,12 @@ Koe 是一只白色比熊。最终形象由主人亲自确认；公开仓库不�
 ![Koe waiting](assets/demo/waiting.gif)
 ![Koe review](assets/demo/review.gif)
 
+## 竖版演示视频
+
+[下载 1080 × 1440 小红书 MP4](assets/video/koe-codex-pet-xhs.mp4)
+
+视频长 16.3 秒，依次展示点击、拖动、空闲打盹、鼠标跟随、等待回复和任务完成提醒。视频帧和 GIF 都直接来自最终去绿边图集。
+
 ## 安装
 
 需要支持 Pets 的 Codex 桌面版。在 Windows PowerShell 中运行：
@@ -110,6 +116,7 @@ release/                         Skill ZIP
 docs/                            方法、交互映射与隐私说明
 assets/demo/                     各状态 GIF
 assets/xiaohongshu/              9 张竖版发布素材
+assets/video/                    1080 × 1440 演示 MP4
 xiaohongshu/                     正文与标题备选
 scripts/                         安装、验证和排版脚本
 ~~~
